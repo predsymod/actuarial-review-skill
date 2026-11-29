@@ -1,0 +1,53 @@
+# ASOP 56 Modeling
+
+*Review reference. A summary written for reviewers, not the standard itself; see NOTICE.md.*
+
+ASOP NO. 56, MODELING: WHAT TO CHECK WHEN REVIEWING A WORK PRODUCT
+
+Source: Actuarial Standards Board, ASOP No. 56 (Doc. No. 195), effective for work performed on or after October 1, 2020. This is a paraphrased review aid with section references. It is not the standard and not actuarial advice. Before relying on any point, read the ASOP at actuarialstandardsboard.org (Standards of Practice, No. 56) and check for a newer revision. Cite section numbers, not this summary. The Academy's Applicability Guidelines list ASOP 56 against almost every common actuarial task, so assume it is relevant unless the model's output is clearly immaterial.
+
+1. SCOPE (1.1, 1.2, 2.8)
+- It covers designing, developing, selecting, modifying, using, reviewing or evaluating models, in any practice area. An actuary who uses a model built by others and is responsible for its output is covered.
+- WHEN REVIEWING: a reviewing or evaluating actuary should be reasonably satisfied that the services were performed in accordance with this standard, applying it to the extent practicable within the scope of the review (1.2).
+- It applies when, in the actuary's professional judgment, the intended user's reliance on the output has a material effect (materiality guided by ASOP 1, section 2.6). It applies only to the extent of the actuary's responsibility, which can be a whole model or a small part of one. Individual pension benefit calculations and nondiscrimination testing are outside it (ASOP 4, section 1.2). If another ASOP conflicts, the other ASOP governs; law prevails over the standard.
+- A model is a simplified representation of relationships among real-world variables, with three components: input (delivers data and assumptions), processing (turns input into output), and results (turns output into useful business information) (2.8). A workbook or script that does this will generally fit; decide materiality from what the output is used for.
+- Other key terms: assumption (2.1), data (2.2), governance and controls (procedures and structure that reduce the risk that output is not reliably calculated or not used as intended) (2.3), hold-out data (2.4), intended purpose (2.6), intended user (2.7), model risk (the risk of adverse consequences from relying on a model that does not adequately represent what it models, or from misuse or misinterpretation) (2.9), model run (2.10), output (2.11), overfitting (2.12), parameter (2.13).
+
+2. PURPOSE AND STRUCTURE (3.1)
+- The actuary should understand the model's intended purpose (3.1). Designing or modifying: confirm the model's capability is consistent with that purpose (level of detail, dependencies, ability to show volatility around expected values) (3.1.1). Selecting, reviewing or evaluating: confirm it reasonably meets the purpose (3.1.2). Using: make reasonable efforts to confirm structure, data, assumptions, governance and controls, and testing and output validation are consistent with the purpose (3.1.3).
+- Structure (3.1.4): are the provisions and risks specific to the business segment, contract or plan that are material reflected? Is the form (deterministic or stochastic projection, statistical, predictive) appropriate? Does the use call for a particular level of detail (does grouping inputs still give reasonable output)? Is there a material overfitting risk? Does the model represent material options (for example surrender, call or early retirement options)?
+
+3. DATA AND ASSUMPTIONS (3.1.5, 3.1.6, 3.3)
+- Data should be appropriate to the purpose, with ASOP 23 applying when selecting, reviewing or evaluating data used directly or to derive assumptions (3.1.5, 3.3).
+- Assumptions should be appropriate to the purpose (3.1.6). Where the actuary takes responsibility for setting one, the actuary should consider: actual experience properly modified for the circumstances (if available, relevant and reliable); other relevant experience such as industry experience; future expectations including market data; other relevant sources (3.1.6 a). A range of assumptions may be considered, and if so whether the runs analysed fit the purpose (b). Assumptions should be reasonably consistent with one another within a run; material inconsistencies and known reasons should be disclosed (for law-prescribed assumptions the disclosure may be limited to identifying the possibility of inconsistency) (c). When reusing a model, check that input unchanged from the prior run is still appropriate (d). Assess whether the model is reasonable IN THE AGGREGATE: individually reasonable assumptions can combine, through conservatism or optimism in several, into unreasonable output (e).
+
+4. UNDERSTANDING THE MODEL AND RELIANCE (3.2, 3.4, 3.5)
+- When communicating results the actuary should understand the basic operation, important dependencies and major sensitivities; known weaknesses in assumptions or methods and other limitations with material implications; and limits of data, time constraints and other practical considerations that could materially affect fitness for purpose (3.2).
+- Relying on a model built by others (vendor, colleague) where the actuary has limited ability to get information or understand it: disclose the extent of reliance and make a reasonable attempt to gain a basic understanding (original intended purpose, general operation, major sensitivities and dependencies, key strengths and limitations); make practical efforts to comply with the other applicable sections (3.4).
+- Relying on experts is allowed. Consider whether they are experts in the field, the extent to which the model has been reviewed or validated by experts (including known differences of opinion), applicable industry or regulatory standards and certification, and whether the underlying science is likely to give useful models. Disclose the extent of reliance (3.5).
+
+5. MODEL RISK, TESTING AND VALIDATION (3.6)
+- The actuary should evaluate model risk and, if appropriate, take reasonable steps to mitigate it. What is reasonable depends on purpose, nature and complexity, operating environment and governance and controls, changes to the model or its environment, and cost against risk reduction (3.6).
+- TESTING (3.6.1): for runs relied on by the intended user, perform sufficient testing to ensure the model reasonably represents what is intended. It may include: (a) reconciling input values to the source system or study, and addressing and documenting material differences; (b) checking formulas, logic and table references; (c) sensitivity testing, that is testing that output moves as expected when key assumptions change; (d) reconciling output to prior runs, given changes in data, assumptions, formulas or other aspects.
+- OUTPUT VALIDATION (3.6.2): validate that the output reasonably represents what is being modelled. Depending on purpose, this may include comparing preliminary output to historical actual results, applying the model to hold-out data (for predictive models), statistical or analytical reasonableness tests of output, sensitivity tests, and comparison with an alternative model.
+- Review by another qualified professional may be considered, depending on the model's nature and complexity (3.6.3). Reasonable governance and controls should be used, or the actuary may rely on others to use them (3.6.4). To limit misuse and misinterpretation, use ASOP 41, especially sections 3.4.1 (cautions about uncertainty or risk) and 3.7 (other users) (3.6.5).
+
+6. DOCUMENTATION (3.7)
+- The actuary should consider preparing and retaining documentation supporting compliance with section 3 and the section 4 disclosures. If documentation is prepared, it should let another actuary qualified in the same practice area assess the reasonableness of the work. The degree is a matter of judgment, scaled to complexity and purpose. See ASOP 41, section 3.8, on retaining other file material.
+
+7. DISCLOSURES IN AN ACTUARIAL REPORT (4)
+- Refer also to ASOPs 23 and 41. Disclose: (a) the intended purpose of the model; (b) material inconsistencies among assumptions and known reasons; (c) material unreasonable output resulting from the aggregation of assumptions; (d) material limitations and known weaknesses; (e) the extent of reliance on models developed by others; (f) the extent of reliance on experts (4.1). As applicable also the ASOP 41 disclosures for law-prescribed assumptions or methods (4.2), assumptions or methods set by another party (4.3), and other material deviations from this ASOP (4.4 of ASOP 41, via 4.2 c). Nothing requires disclosure of confidential information (4.3).
+
+PRACTICAL PROMPTS FOR SPREADSHEETS AND CODE (reviewer's suggestions, NOT requirements of the ASOP)
+- Structure: are inputs, calculations and outputs separated and labelled? Is there a documented purpose and a list of sources for each input? Are units, signs and dates clear?
+- Formulas: look for hard-coded numbers inside formulas, formulas that change pattern along a row or column, pasted values over formulas, ranges that stop short of the data, circular references, volatile or fragile references, hidden sheets, rows or columns, and links to other files.
+- Checks: are there reconciliation checks to source totals and prior versions, with results shown? Is there a sensitivity or scenario table, and do results move in the expected direction?
+- Change control: version label, change log, who last changed it and why. Macros or scripts: documented, versioned, with tests where practical; random seeds, package versions and file paths recorded.
+- Output: can each headline figure be traced back to inputs? Are limitations stated next to the results, not just in a separate memo?
+
+HOW TO REPORT FINDINGS FROM THIS SKILL
+- For each point give: where it is (sheet and cell, script and line, page, section), the ASOP 56 section, what is missing or unclear, why it matters, and a suggested fix or question for the author.
+- Separate 'not found in the material I was given' from 'cannot tell without asking the author'. Testing, validation and governance may exist but not be visible in the file you were given; ask before concluding they are absent.
+- Use observational wording ('I could not find...', 'does not appear to...'). Do not declare that a standard was violated.
+- Degree matters: the standard scales testing and documentation to purpose and complexity (3.6, 3.7). A small, low-stakes helper workbook does not need the controls of a financial reporting model.
+- This is a reviewer's aid. It does not replace professional judgment, and it is not an actuarial communication or advice.

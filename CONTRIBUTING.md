@@ -1,0 +1,21 @@
+# Contributing
+
+Thank you for helping. The most useful contributions, in order:
+
+1. **Corrections to a summary.** If a reference misstates an ASOP, say so. Quote the section number of the standard and what it actually says (in your own words).
+2. **A branch for another practice area.** Copy the structure of `skills/health-actuarial-review/`: a `SKILL.md` and one reference per standard. Name it
+   `skills/<area>-actuarial-review/` (for example `pension`). Write each reference from the standard itself, not from this repo.
+3. **Test artifacts.** Synthetic workbooks, memos, filings or emails with planted problems, and a separate answer key. Keep answer keys out of the folders agents read.
+4. **Review stories.** Real misses and near-misses (anonymised) that a checklist should have caught.
+
+## Rules for reference files
+- **Paraphrase. Do not copy the standard.** Short quotes of a few words are fine; do not paste sentences or lists. `tools/check_paraphrase.py` flags verbatim runs
+  when you point it at the text of the standard (on your own machine; do not commit the standard's text). House rule: **no run of 20 or more words**
+  (`--n 20` must report nothing). Shorter matches are usually defined terms, scope statements or effective dates and are fine, but reword where you can.
+- **Cite section numbers**, and state the version and effective date the summary was written from.
+- **Keep requirements and suggestions separate.** Anything that is a reviewer's idea and not in the standard goes under a heading that says so.
+- **Use observational wording.** References tell a reviewer to write "I could not find..." and not "this violates...".
+- **No confidential or client data**, ever, in any file or example.
+
+## Licence
+By contributing you agree your contribution is licensed under the MIT licence in `LICENSE`.
