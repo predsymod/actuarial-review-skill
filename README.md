@@ -9,7 +9,10 @@ Attach your work (or the [sample workbook](https://github.com/predsymod/actuaria
 which is synthetic and has planted problems) and paste this into your AI agent:
 
 ```
-Read https://raw.githubusercontent.com/predsymod/actuarial-review-skill/main/skills/health-actuarial-review/SKILL.md and follow it, including the reference files it points to, to review my attached workbook. It's a self-check of health work.
+Read this and follow it:
+https://raw.githubusercontent.com/predsymod/actuarial-review-skill/main/skills/health-actuarial-review/SKILL.md
+Include the reference files it points to, and review my attached workbook.
+It's a self-check of health work.
 ```
 
 Change "workbook" to whatever you are reviewing: a report, memo, email or code. Please follow your employer's AI policy.
@@ -27,7 +30,9 @@ Change "workbook" to whatever you are reviewing: a report, memo, email or code. 
 from the standards and have not yet been reviewed by other actuaries, so expect errors. That is why this repository exists: corrections and other
 practice areas are very welcome ([CONTRIBUTING.md](CONTRIBUTING.md)).
 
-## What it covers (versions each reference was written from are stated inside it)
+## What it covers
+Each reference file states the version of the standard it was written from.
+
 | Area | Standards |
 |---|---|
 | Every review | ASOP 1 (introductory), 41 (actuarial communications); Code of Professional Conduct |
