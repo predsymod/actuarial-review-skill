@@ -18,4 +18,4 @@ for newer versions and open exposure drafts before relying on any point here. Ea
 
 ## Confidential data
 Do not give an AI tool material you are not authorised to share. Follow your employer's and your clients' policies on AI tools (see the Code of
-Professional Conduct, Precept 9). Use synthetic or non-confidential material to try this out.
+Professional Conduct, Precept 9).

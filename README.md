@@ -4,28 +4,28 @@ A pre-review and self-check **skill** that an AI agent can run on an actuarial w
 It works through relevant Actuarial Standards of Practice and the Code of Professional Conduct, and hands back prioritized findings,
 what looks good, and questions for the author. **Health is the first practice area built out; help extending it to others is very welcome.**
 
+## Quick start
+Attach your work (or the [sample workbook](https://github.com/predsymod/actuarial-review-skill/raw/main/samples/SAMPLE_synthetic_IBNR_estimate_Q2_2026.xlsx),
+which is synthetic and has planted problems) and paste this into your AI agent:
+
+```
+Read https://raw.githubusercontent.com/predsymod/actuarial-review-skill/main/skills/health-actuarial-review/SKILL.md and follow it, including the reference files it points to, to review my attached workbook. It's a self-check of health work.
+```
+
+Change "workbook" to whatever you are reviewing: a report, memo, email or code. Please follow your employer's AI policy.
+
+- **If your agent can't open web links:** [download the ZIP](https://github.com/predsymod/actuarial-review-skill/archive/refs/heads/main.zip),
+  give it the files, and say *"Follow SKILL.md to review my workbook. It's a self-check of health work."*
+- **If your tool loads "Agent Skills"** (such as Claude Code): copy the folder `skills/health-actuarial-review/` into its skills folder
+  (for Claude Code, `~/.claude/skills/`), then ask: *"Review my workbook with the health actuarial review skill."*
+- **For spreadsheets,** use a tool that can read formulas and hidden sheets, not only the displayed values.
+
 > **It is a pre-review assistant, not a peer review.** A peer reviewer is a qualified, independent actuary. It is not actuarial advice, and it
 > is an independent personal project, not endorsed by any actuarial organization. See [NOTICE.md](NOTICE.md).
 
 **Status: v0.1, early.** Health is covered; for other practice areas only the general checks apply. The summaries were drafted with AI assistance
 from the standards and have not yet been reviewed by other actuaries, so expect errors. That is why this repository exists: corrections and other
 practice areas are very welcome ([CONTRIBUTING.md](CONTRIBUTING.md)).
-
-## Use it
-Get the files first: choose **Code → Download ZIP** above and unzip it, or `git clone` this repository. Then use whichever fits your tool.
-
-- **A tool that loads "Agent Skills"** (a `SKILL.md` plus reference files), such as Claude Code: copy the folder `skills/health-actuarial-review/`
-  into its skills folder (for Claude Code, `~/.claude/skills/`), then ask: *"Review my workbook with the health actuarial review skill."*
-- **An agent that can open files on your computer:** open the unzipped folder in it and say:
-  > Read `skills/health-actuarial-review/SKILL.md` and follow it to review my workbook. It's a self-check, health, not confidential.
-- **A chat app:** attach the downloaded ZIP (if your app can open one) or the files in `skills/health-actuarial-review/`, plus your work, and say:
-  > Follow SKILL.md to review my workbook. It's a self-check, health, not confidential.
-
-For spreadsheets, use a tool that can read **formulas and hidden sheets**, not only the displayed values.
-
-Try it first on [samples/SAMPLE_synthetic_IBNR_estimate_Q2_2026.xlsx](samples/SAMPLE_synthetic_IBNR_estimate_Q2_2026.xlsx) (synthetic, with planted problems).
-
-**Confidentiality:** your AI assistant sees whatever you give it. Use non-confidential or synthetic material and follow your employer's AI policy.
 
 ## What it covers (versions each reference was written from are stated inside it)
 | Area | Standards |
