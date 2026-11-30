@@ -33,8 +33,9 @@ Try it first on [samples/SAMPLE_synthetic_IBNR_estimate_Q2_2026.xlsx](samples/SA
 Not yet covered: other practice areas (pension, P&C, life), LTC, retiree group benefits (ASOP 6), and the Academy's practice notes.
 
 ## Also available as a step-by-step workflow
-The author also publishes this review on [MCPforX](https://mcpforx.com), a platform they built, for people who want a record of how a review
-was run. You don't need it to use or contribute to this skill.
+The author also publishes [this review as a step-by-step workflow](https://mcpforx.com/s/BWtHIvEuCK13QRjujdGCJmzHStYt1p8mEaVuXDLYyjE) on MCPforX,
+a platform they built, for people who want a record of how a review was run (this needs a free account). You don't need it to use or contribute to
+this skill.
 
 ## Licence
 MIT, see [LICENSE](LICENSE). The standards themselves belong to their publishers (see [NOTICE.md](NOTICE.md)).
