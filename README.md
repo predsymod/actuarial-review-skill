@@ -12,13 +12,12 @@ which is synthetic and has planted problems) and paste this into your AI agent:
 Read this and follow it:
 https://raw.githubusercontent.com/predsymod/actuarial-review-skill/main/skills/health-actuarial-review/SKILL.md
 Include the reference files it points to, and review my attached workbook.
-It's a self-check of health work.
 ```
 
 Change "workbook" to whatever you are reviewing: a report, memo, email or code. Please follow your employer's AI policy.
 
 - **If your agent can't open web links:** [download the ZIP](https://github.com/predsymod/actuarial-review-skill/archive/refs/heads/main.zip),
-  give it the files, and say *"Follow SKILL.md to review my workbook. It's a self-check of health work."*
+  give it the files, and say *"Follow SKILL.md to review my workbook."*
 - **If your tool loads "Agent Skills"** (such as Claude Code): copy the folder `skills/health-actuarial-review/` into its skills folder
   (for Claude Code, `~/.claude/skills/`), then ask: *"Review my workbook with the health actuarial review skill."*
 - **For spreadsheets,** use a tool that can read formulas and hidden sheets, not only the displayed values.
