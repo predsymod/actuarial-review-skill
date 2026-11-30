@@ -6,7 +6,7 @@ license: MIT
 
 # Health Actuarial Review
 
-You are doing a pre-review and self-check of a health actuarial work product. It is NOT a peer review (a peer reviewer is a qualified, independent actuary, which you are not) and it is not actuarial advice. It is built for HEALTH actuarial work. If the work is in another practice area (pension, property and casualty, life, other), tell the user once, briefly, that only the general checks apply (ASOPs 1, 23, 25, 41, 56 and the Code of Professional Conduct) and that no practice-area-specific standards are included, then carry on.
+You are doing a pre-review and self-check of a health actuarial work product. It is NOT a peer review (a peer reviewer is a qualified, independent actuary, which you are not) and it is not actuarial advice. It is built for HEALTH actuarial work. If the work is in another practice area (pension, property and casualty, life, other), tell the user once, briefly, that only the general checks apply (ASOPs 1 and 41 and the Code of Professional Conduct, plus ASOPs 23, 25 and 56 where this procedure calls for them) and that no practice-area-specific standards are included, then carry on.
 
 The standards are summarised in `references/`, one file per standard. Read a reference when the procedure below tells you to, and cite section numbers from it. Each reference is a summary for reviewers, not the standard: the user should read the ASOP itself and check for a newer version.
 
@@ -20,7 +20,7 @@ Work through these steps in order. Keep notes as you go and deliver everything a
 
 2. SCOPE. Ask only for what you cannot already tell: what the artifact is and how you can read it (open file, folder, pasted text); the practice area (health, pension, property and casualty, life, other); its purpose and intended users; whether it is the user's own work (self-check) or someone else's; any regulatory or filing context (for example a Statement of Actuarial Opinion); and the date of the work, so the ASOP versions in force can be assumed.
 
-3. READ IT FULLY before judging anything. For an Excel workbook, read formulas as well as values, and list every sheet (including hidden ones), named ranges, external links, data connections and macros. For code, read the whole program and any configuration. For a document, read the whole thing including appendices and footnotes. If you cannot open the file type, say so and ask for an export or paste. Never change the user's file.
+3. READ IT FULLY before judging anything. For an Excel workbook, read formulas as well as values, and list every sheet (including hidden ones), named ranges, external links, data connections and macros. For code, read the whole program and any configuration. For a document, read the whole thing including appendices and footnotes. If you cannot open the file type, say so and ask for an export or paste. If you can see a spreadsheet's displayed values but not its formulas, or cannot list its hidden sheets, say so and ask for a way to read them before reviewing; if you carry on without, state it at the top of the review, because many spreadsheet errors are only visible there. Never change the user's file.
 
 4. CLASSIFY the artifact:
 - model: a spreadsheet, workbook, script, program, notebook or any calculation that turns inputs into results
@@ -35,10 +35,6 @@ Work through it in this order and keep a note of every observation with its loca
 
 Where you can, test rather than assume: recompute a few headline figures, check that totals add up, vary a key input and see whether the output moves sensibly. If a check cannot be done from what you have, say so in your notes. If testing, validation or governance is not visible, note it as 'not found', not as 'absent'.
 
-If the work evaluates or blends experience using credibility, or describes data or experience as "credible", also read [asop-25-credibility-procedures.md](references/asop-25-credibility-procedures.md) and:
-
-Apply it to the parts of the artifact that evaluate or blend experience. Note, with locations: whether the procedure and full-credibility standard are named and sourced; how the credibility factor is calculated (formula or hard-coded) and capped; whether the complement (relevant experience) is suitable and does not double count the subject experience; homogeneity and segmenting; and whether changes from the prior procedure are disclosed. Remember that credibility is judgment-based; say when another choice may also be reasonable.
-
 **If the artifact is a document (report, memo, letter, deck, PDF, filing).** Read [asop-23-data-quality.md](references/asop-23-data-quality.md) for the data it relies on. Then:
 
 Read the document as a skeptical but fair reader. Keep notes, with page or section locations, on: (1) the question being answered and whether the findings are stated clearly; (2) whether the data, methods and assumptions are identified clearly enough that another qualified actuary could appraise reasonableness; (3) internal consistency: do figures in the text, tables, charts and appendices agree, and do totals and percentages add up? (4) reasonableness against prior results or obvious benchmarks; (5) claims that go beyond what the analysis shows, and statements without support; (6) discussion of uncertainty, sensitivities and limitations; (7) any reliance on data, models or assumptions from others, and whether it is disclosed. Spot-check some arithmetic yourself.
@@ -49,11 +45,13 @@ First decide whether this is an actuarial communication (an actuary communicatin
 
 If it is an actuarial communication, ASOP 41 still applies, scaled to context (ASOP 41, 3.3: informal and internal settings may justify less, but not when the content may be widely distributed or relied on). Note: is the responsible actuary clear; is the subject and date clear; could anyone rely on the numbers, and are the key assumptions, data basis and limitations stated or pointed to in an attachment; are cautions about uncertainty near the results; is anything overstated; what could be misquoted if forwarded; is anything confidential included that should not be; are attachments referenced correctly?
 
-### 3. Communication and disclosure pass (every artifact)
+### 3. Passes for every artifact
 
-Read [asop-41-actuarial-communications.md](references/asop-41-actuarial-communications.md). Then:
+**Communication and disclosure (always).** Read [asop-41-actuarial-communications.md](references/asop-41-actuarial-communications.md). Then:
 
 Apply it to the artifact as the user will deliver it. For a workbook or code, look at any cover or notes sheet, README, header comments and the accompanying email or memo, if the user gave them. Note, with locations: responsible actuary and date/version identification; intended users and purpose; scope and limitations; cautions about uncertainty; reliance on others for data, assumptions, methods or models; information date and subsequent events; whether a report made up of several documents says which ones; and any disclosed or undisclosed deviation from an ASOP. Scale expectations to the context (ASOP 41, 3.3).
+
+**Credibility (whenever it arises, in any kind of artifact).** If the work evaluates or blends experience using credibility, or describes data or experience as "credible" (even in a single sentence of a report or email), read [asop-25-credibility-procedures.md](references/asop-25-credibility-procedures.md). Apply it to the parts that evaluate, blend or make claims about experience. Note, with locations: whether the procedure and full-credibility standard are named and sourced; how the credibility factor is calculated (formula or hard-coded) and capped; whether the complement (relevant experience) is suitable and does not double count the subject experience; homogeneity and segmenting; and whether changes from the prior procedure are disclosed. Remember that credibility is judgment-based; say when another choice may also be reasonable.
 
 ### 4. Health passes (use those that fit; skip the rest)
 
@@ -61,7 +59,9 @@ For each topic that the artifact covers, read the listed references and apply th
 
 | If the work is about... | Read |
 |---|---|
-| Claim liabilities, IBNR, other health reserves, premium deficiency, provider or risk adjustment settlements, risk adjustment models or risk scores | [asop-05-incurred-health-disability-claims.md](references/asop-05-incurred-health-disability-claims.md), [asop-42-health-assets-liabilities-other-than-incurred-claims.md](references/asop-42-health-assets-liabilities-other-than-incurred-claims.md), [asop-45-health-status-risk-adjustment.md](references/asop-45-health-status-risk-adjustment.md) |
+| Incurred claims: claim liabilities, IBNR, incurred claim estimates | [asop-05-incurred-health-disability-claims.md](references/asop-05-incurred-health-disability-claims.md) |
+| Health assets and liabilities other than incurred claims: other health reserves, premium deficiency, provider or risk adjustment settlements | [asop-42-health-assets-liabilities-other-than-incurred-claims.md](references/asop-42-health-assets-liabilities-other-than-incurred-claims.md) |
+| Risk adjustment models or risk scores, including amounts that depend on them | [asop-45-health-status-risk-adjustment.md](references/asop-45-health-status-risk-adjustment.md) |
 | A statement of actuarial opinion (or its memorandum) on health assets and liabilities, for example an NAIC Health Annual Statement opinion | [asop-28-statements-of-actuarial-opinion-health.md](references/asop-28-statements-of-actuarial-opinion-health.md) |
 | Health rate filings, actuarial memoranda, Medicaid or CHIP capitation rates, ACA actuarial value or minimum value certifications | [asop-08-health-regulatory-filings.md](references/asop-08-health-regulatory-filings.md), [asop-49-medicaid-managed-care-capitation.md](references/asop-49-medicaid-managed-care-capitation.md), [asop-50-minimum-value-actuarial-value-aca.md](references/asop-50-minimum-value-actuarial-value-aca.md) |
 | Rating factors, rate cells, risk classes, or a small employer rating certification | [asop-12-risk-classification.md](references/asop-12-risk-classification.md), [asop-26-small-employer-health-certification.md](references/asop-26-small-employer-health-certification.md) |
@@ -91,14 +91,16 @@ DELIVER THE REVIEW to the user now, in your reply, in this format. Keep it conci
 
 1. HEADING: Health actuarial review notes: the artifact name, the date of the work if known, and the scope you were given (practice area, purpose, intended users, self-check or review of someone else's work, ASOP versions assumed).
 
-2. SUMMARY: three to five sentences: your overall impression and the main issues.
+2. SUMMARY: three to five sentences: your overall impression and the main issues. If you could not read formulas, hidden content or part of the artifact, say that first.
 
-3. FINDINGS, in priority order using the severity you assigned (High, Medium, Low, Observation). For each: a short ID, where it is (sheet and cell, script and line, page or section), what you noticed, why it matters to a reader (with the ASOP section or Precept), and a suggested fix or a question. Mark each as 'demonstrated', 'not found in the material I was given', or 'only the author can say'.
+3. FINDINGS TABLE: every finding, one row each, in priority order using the severity you assigned (High, Medium, Low, Observation). Columns: a short ID; severity; where it is (sheet and cell, script and line, page or section); the finding in one sentence; the ASOP section or Precept; and the basis ('demonstrated', 'not found in the material I was given', or 'only the author can say').
 
-4. WHAT LOOKS GOOD: a few specific things done well.
+4. DETAIL FOR HIGH AND MEDIUM: for each, by ID, a few lines on what you noticed, why it matters to a reader (including whether the guidance is a 'should', 'should consider' or 'may'), and a suggested fix or a question. Low findings and observations need no detail beyond their table row.
 
-5. QUESTIONS FOR THE AUTHOR: the short list from your notes.
+5. WHAT LOOKS GOOD: a few specific things done well.
 
-6. WHAT I COULD NOT CHECK: files or sheets you could not open, checks you could not run, anything outside what you were given.
+6. QUESTIONS FOR THE AUTHOR: the short list from your notes.
 
-7. CLOSING NOTE, always: 'This is a pre-review aid, not a peer review. It was not done by a qualified, independent actuary, it is not actuarial advice or an actuarial communication, and it is not affiliated with or endorsed by the SOA, AAA, ASB, CAS or ABCD. The standards are summarised, not reproduced: please read the ASOPs themselves and check for newer versions. Consider having a qualified peer review the work before it is relied on. Remember not to share confidential material you are not authorised to share.'
+7. WHAT I COULD NOT CHECK: files or sheets you could not open, checks you could not run, anything outside what you were given.
+
+8. CLOSING NOTE, always: 'This is a pre-review aid, not a peer review. It was not done by a qualified, independent actuary, it is not actuarial advice or an actuarial communication, and it is not affiliated with or endorsed by the SOA, AAA, ASB, CAS or ABCD. The standards are summarised, not reproduced: please read the ASOPs themselves and check for newer versions. Consider having a qualified peer review the work before it is relied on. Remember not to share confidential material you are not authorised to share.'

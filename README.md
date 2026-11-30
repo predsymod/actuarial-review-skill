@@ -12,10 +12,16 @@ from the standards and have not yet been reviewed by other actuaries, so expect 
 practice areas are very welcome ([CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## Use it
-The skill follows the open "Agent Skills" layout (a `SKILL.md` plus reference files), so it works in tools that load such skills (copy
-`skills/health-actuarial-review/` into your skills folder). With any other agent, tell it:
+Get the files first: choose **Code → Download ZIP** above and unzip it, or `git clone` this repository. Then use whichever fits your tool.
 
-> Read `skills/health-actuarial-review/SKILL.md` and follow it to review my workbook. It's a self-check, health, not confidential.
+- **A tool that loads "Agent Skills"** (a `SKILL.md` plus reference files), such as Claude Code: copy the folder `skills/health-actuarial-review/`
+  into its skills folder (for Claude Code, `~/.claude/skills/`), then ask: *"Review my workbook with the health actuarial review skill."*
+- **An agent that can open files on your computer:** open the unzipped folder in it and say:
+  > Read `skills/health-actuarial-review/SKILL.md` and follow it to review my workbook. It's a self-check, health, not confidential.
+- **A chat app:** attach the downloaded ZIP (if your app can open one) or the files in `skills/health-actuarial-review/`, plus your work, and say:
+  > Follow SKILL.md to review my workbook. It's a self-check, health, not confidential.
+
+For spreadsheets, use a tool that can read **formulas and hidden sheets**, not only the displayed values.
 
 Try it first on [samples/SAMPLE_synthetic_IBNR_estimate_Q2_2026.xlsx](samples/SAMPLE_synthetic_IBNR_estimate_Q2_2026.xlsx) (synthetic, with planted problems).
 
@@ -24,7 +30,10 @@ Try it first on [samples/SAMPLE_synthetic_IBNR_estimate_Q2_2026.xlsx](samples/SA
 ## What it covers (versions each reference was written from are stated inside it)
 | Area | Standards |
 |---|---|
-| Every review | ASOP 1 (introductory), 23 (data quality), 25 (credibility), 41 (actuarial communications), 56 (modeling); Code of Professional Conduct |
+| Every review | ASOP 1 (introductory), 41 (actuarial communications); Code of Professional Conduct |
+| Spreadsheets, code and other models | ASOP 56 (modeling), 23 (data quality) |
+| Documents and reports | ASOP 23 (data quality) |
+| Any work that uses or claims credibility | ASOP 25 (credibility) |
 | Health claims, reserves and risk adjustment | ASOP 5, 42, 45 |
 | Health opinions | ASOP 28 |
 | Health rates, filings and certifications | ASOP 8, 49, 50 |
