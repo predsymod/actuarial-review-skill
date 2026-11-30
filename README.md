@@ -45,10 +45,5 @@ Each reference file states the version of the standard it was written from.
 
 Not yet covered: other practice areas (pension, P&C, life), LTC, retiree group benefits (ASOP 6), and the Academy's practice notes.
 
-## Also available as a step-by-step workflow
-The author also publishes [this review as a step-by-step workflow](https://mcpforx.com/s/BWtHIvEuCK13QRjujdGCJmzHStYt1p8mEaVuXDLYyjE) on MCPforX,
-a platform they built, for people who want a record of how a review was run (this needs a free account). You don't need it to use or contribute to
-this skill.
-
 ## Licence
 MIT, see [LICENSE](LICENSE). The standards themselves belong to their publishers (see [NOTICE.md](NOTICE.md)).
