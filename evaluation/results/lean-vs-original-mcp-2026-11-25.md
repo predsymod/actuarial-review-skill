@@ -21,5 +21,5 @@ Reading
 - The finding counts differ run to run (3 to 5 High, 7 to 11 Medium), so counts are a rough outcome signal only.
 
 Problems seen
-- find_expertise has no code parameter. An exact code lookup works only if the whole query is the code. Told to "use code X", three of six first attempts searched with sentences, matched the wrong workflows (MEPS Annual Update, Reserve Tree) and left runs open at step 1. Prompts must say query="CODE".
+- find_expertise has no code parameter. An exact code lookup works only if the whole query is the code. Told to "use code X", three of six first attempts searched with sentences, matched unrelated workflows and left runs open at step 1. Prompts must say query="CODE".
 - Step 1 routing lists conditions only for model and email; a document takes the default edge, which agents found confusing. An explicit edge for "document" would make the route record say why.

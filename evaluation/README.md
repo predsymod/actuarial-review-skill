@@ -1,6 +1,8 @@
 # Evaluation plan: static skill vs structured workflow
 
-**Status: plan only. No results yet.** Written before any comparison runs so the measures cannot be chosen after seeing the answer.
+**Status: early, small runs only (see [results/](results/)).** So far no quality difference between the two forms on the artifacts tried; the
+samples are too small, and the grading too informal, to conclude much. The plan below was written before the comparison runs so the measures could
+not be chosen after seeing the answer; those early runs do not yet follow all of it.
 
 ## The question
 The same review content exists in two delivery forms:
