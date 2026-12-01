@@ -1,6 +1,6 @@
 ---
 name: health-actuarial-review
-description: Pre-review and self-check of health actuarial work products (Excel workbooks and models, code, reports, memos, filings and emails) against the relevant Actuarial Standards of Practice (ASOPs) and the Code of Professional Conduct. Use when asked to review, check or QA an actuarial deliverable. Produces prioritized findings, what looks good, and questions for the author. Not a peer review and not actuarial advice.
+description: Pre-review and self-check of health actuarial work products (Excel workbooks and models, code, reports, memos, filings and emails) against the relevant Actuarial Standards of Practice (ASOPs) and the Code of Professional Conduct. Use when asked to review, check or QA an actuarial deliverable. Produces a one-file HTML review report with prioritized findings, what looks good, and questions for the author. Not a peer review and not actuarial advice.
 license: MIT
 ---
 
@@ -75,32 +75,30 @@ Where an artifact touches several topics, work through each in the order of the 
 Read [asop-01-introductory.md](references/asop-01-introductory.md) and [code-of-professional-conduct.md](references/code-of-professional-conduct.md). Then apply them to everything in your notes:
 
 1. MATERIALITY AND SEVERITY. Rank each observation by how far it could influence a decision of an intended user, and give it a severity:
-- HIGH: a demonstrated error or inconsistency that changes, or could change, a headline figure or conclusion; a scale or units error (for example thousands versus dollars) that could mislead a reader; a total that does not foot; a typed or pasted value that overrides a formula in the calculation chain; or a key conclusion stated more strongly than the work supports where the reader is likely to rely on it.
+- HIGH: a confirmed error or inconsistency that changes, or could change, a headline figure or conclusion; a scale or units error (for example thousands versus dollars) that could mislead a reader; a total that does not foot; a typed or pasted value that overrides a formula in the calculation chain; or a key conclusion stated more strongly than the work supports where the reader is likely to rely on it.
 - MEDIUM: inconsistent inputs or assumptions that do not currently change the result; a check or control that cannot fail (for example a typed 'OK'); unsupported claims or missing support for an important assumption; missing disclosures or testing evidence for output others will rely on.
 - LOW: documentation and housekeeping points, hidden or unused content, missing identification details on an internal draft, typed values that should be formulas but change nothing today.
 - OBSERVATION: differences of judgment within a reasonable range, context, and things done well.
 Scale to the setting (ASOP 41, 3.3): for a short internal note, missing formal disclosures are Low or Medium unless the content may be widely distributed or relied on. Drop or downgrade items that are immaterial, are only 'may' items, or are differences of judgment within a reasonable range.
-2. For each remaining item decide: is it an error or inconsistency you can demonstrate; something that looks missing but may exist elsewhere ('not found in the material I was given'); or something only the author can answer. Cite the ASOP section or Precept it relates to and say whether the guidance is a 'should', 'should consider' or 'may'.
+2. For each remaining item decide how you know it: CONFIRMED (you can show it from the file, for example by recalculating or pointing to the cells); NOT FOUND (it looks missing from what you were given but may exist elsewhere); or ASK THE AUTHOR (only they can answer). Cite the ASOP section or Precept it relates to and say whether the guidance is a 'should', 'should consider' or 'may'.
 3. Make a short list of questions for the author about things the document cannot show: qualification and acknowledgement, conflicts and compensation, confidentiality of the underlying data, and any review already done.
 4. Write every finding courteously and objectively, as an observation or question, never as an accusation or a declaration that a standard or the Code was violated. Note what is done well.
 5. Note which ASOP versions you assumed applied on the date of the work, and anything you could not check.
 
 ### 6. Deliver
 
-DELIVER THE REVIEW to the user now, in your reply, in this format. Keep it concise and specific.
+DELIVER THE REVIEW as ONE self-contained HTML file that the user can open in any browser, attach to an email, share, or print to PDF. Then tell the user, in your reply, where the file is and give two or three lines on what you found.
 
-1. HEADING: Health actuarial review notes: the artifact name, the date of the work if known, and the scope you were given (practice area, purpose, intended users, self-check or review of someone else's work, ASOP versions assumed).
+1. START FROM THE TEMPLATE. Read [report-template.html](report-template.html), copy it and fill it in. Keep its styles and its section order: heading and scope; counts; bottom line; fix first; all findings; what looks good; questions for the author; what was and was not checked; footer. Follow the instructions in its comments, then delete the comments. Do not remove or reword the footer.
 
-2. SUMMARY: three to five sentences: your overall impression and the main issues. If you could not read formulas, hidden content or part of the artifact, say that first.
+2. WRITE IT SHORT AND SPECIFIC.
+- Bottom line: three to five sentences. Say plainly whether the work is ready to circulate and name the main issues. If you could not read formulas, hidden content or part of the artifact, say that first.
+- Fix first: three items, five at most: the findings with the largest effect, High first.
+- Where you can work out what the fixes would do to a headline figure, say so ("about", and what you changed to get it). Never give a figure you did not calculate.
+- Every finding, one table row in priority order (High, Medium, Low, Observation): a short ID; where it is (sheet and cell, script and line, page or section); one or two sentences on what you noticed and the suggested fix or question; how you know (Confirmed, Not found, or Ask the author); and the ASOP section or Precept.
+- Put longer explanation in the finding's expandable "More": the working behind it, why it matters to a reader, and whether the guidance is a 'should', 'should consider' or 'may'. Do this for High findings, and for others only when a sentence is not enough. Do not repeat the table row.
+- Plain words, observational wording, courteous and objective. Never say that a standard or the Code was violated. Note what is done well. Say which ASOP versions you assumed and what you could not check.
 
-3. FINDINGS TABLE: every finding, one row each, in priority order using the severity you assigned (High, Medium, Low, Observation). Columns: a short ID; severity; where it is (sheet and cell, script and line, page or section); the finding in one sentence; the ASOP section or Precept; and the basis ('demonstrated', 'not found in the material I was given', or 'only the author can say').
+3. THE FILE. It must work offline: no scripts, no external links, fonts or images. Escape anything copied from the user's file or your notes (& < >), because a workbook can contain any text. Name it `review-notes-<artifact name>.html` and save it where the user can find it (the output or downloads location your tool provides, or next to the artifact). Never modify or overwrite the user's file.
 
-4. DETAIL FOR HIGH AND MEDIUM: for each, by ID, a few lines on what you noticed, why it matters to a reader (including whether the guidance is a 'should', 'should consider' or 'may'), and a suggested fix or a question. Low findings and observations need no detail beyond their table row.
-
-5. WHAT LOOKS GOOD: a few specific things done well.
-
-6. QUESTIONS FOR THE AUTHOR: the short list from your notes.
-
-7. WHAT I COULD NOT CHECK: files or sheets you could not open, checks you could not run, anything outside what you were given.
-
-8. CLOSING NOTE, always: 'This is a pre-review aid, not a peer review. It was not done by a qualified, independent actuary, it is not actuarial advice or an actuarial communication, and it is not affiliated with or endorsed by the SOA, AAA, ASB, CAS or ABCD. The standards are summarised, not reproduced: please read the ASOPs themselves and check for newer versions. Consider having a qualified peer review the work before it is relied on. Remember not to share confidential material you are not authorised to share.'
+4. IF YOU CANNOT CREATE A FILE. If your tool can only reply in the chat, give the full HTML in one code block and tell the user to save it as a file ending in .html and open it. If it cannot do that either, put the same content in your reply as plain readable text, in the same order, and say that a file was not possible.

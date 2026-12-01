@@ -1,8 +1,8 @@
 # Actuarial Review Skill (free, MIT)
 
 A pre-review and self-check **skill** that an AI agent can run on an actuarial work product: a workbook, model, code, report, memo, filing or email.
-It works through relevant Actuarial Standards of Practice and the Code of Professional Conduct, and hands back prioritized findings,
-what looks good, and questions for the author. **Health is the first practice area built out; help extending it to others is very welcome.**
+It works through relevant Actuarial Standards of Practice and the Code of Professional Conduct, and hands back a single HTML report you can open in any browser, email or print to PDF:
+prioritized findings, what looks good, and questions for the author. **Health is the first practice area built out; help extending it to others is very welcome.**
 
 ## Quick start
 Attach your work (or the [sample workbook](https://github.com/predsymod/actuarial-review-skill/raw/main/samples/SAMPLE_synthetic_IBNR_estimate_Q2_2026.xlsx),

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review notes: {{ARTIFACT NAME}}</title>
+<style>
+  :root { --ink:#0f172a; --mute:#64748b; --line:#e2e8f0; --bg:#fff; --soft:#f8fafc; --high:#b91c1c; --med:#b45309; --low:#475569; --obs:#0f766e; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e2e8f0; --mute:#94a3b8; --line:#334155; --bg:#0f172a; --soft:#1e293b; --high:#fca5a5; --med:#fcd34d; --low:#cbd5e1; --obs:#5eead4; } }
+  body { font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); max-width: 860px; margin: 28px auto; padding: 0 16px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 15px; margin: 26px 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+  .meta { color:var(--mute); font-size: 12.5px; margin: 0 0 2px; }
+  .counts { display:flex; gap:10px; flex-wrap:wrap; margin: 14px 0; }
+  .counts span { border:1px solid var(--line); border-radius: 8px; padding: 6px 12px; background: var(--soft); }
+  .counts b { font-size: 18px; margin-right: 4px; }
+  .box { background: var(--soft); border:1px solid var(--line); border-radius: 8px; padding: 10px 14px; }
+  ol.fix { margin: 0; padding-left: 20px; } ol.fix li { margin: 4px 0; }
+  .tablewrap { overflow-x: auto; }
+  table { border-collapse: collapse; width:100%; font-size: 13px; }
+  th, td { text-align:left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--mute); font-weight: 600; font-size: 12px; }
+  .sev { font-weight: 700; white-space: nowrap; }
+  .High { color: var(--high); } .Medium { color: var(--med); } .Low { color: var(--low); } .Observation { color: var(--obs); }
+  .tag { color: var(--mute); font-size: 12px; white-space: nowrap; }
+  details { margin-top: 4px; } summary { cursor: pointer; color: var(--mute); font-size: 12.5px; }
+  details p { margin: 6px 0 2px; }
+  code { background: var(--soft); padding: 1px 5px; border-radius: 4px; font-size: 12px; }
+  .legend, .foot { color: var(--mute); font-size: 12px; }
+  .foot { margin-top: 26px; border-top: 1px solid var(--line); padding-top: 10px; }
+  @media print {
+    :root { --ink:#0f172a; --mute:#475569; --line:#cbd5e1; --bg:#fff; --soft:#f8fafc; --high:#b91c1c; --med:#b45309; --low:#475569; --obs:#0f766e; }
+    body { margin: 0; max-width: none; } tr { page-break-inside: avoid; }
+  }
+</style></head><body>
+<!--
+INSTRUCTIONS FOR THE AI AGENT (delete every HTML comment, including this one, before saving).
+Fill in every {{placeholder}} and delete the ones that do not apply. Keep the styles exactly as they are. Save the result as ONE file.
+- No scripts, no external links, fonts or images. Links are allowed only to the skill repository.
+- ESCAPE everything copied from the user's file or from your own notes: write & as &amp;, < as &lt; and > as &gt;.
+- Severity class names are exactly: High, Medium, Low, Observation.
+-->
+
+<h1>Review notes: {{ARTIFACT NAME}}</h1>
+<p class="meta">File: {{file name}} (last saved {{date, or "date not available"}}) · {{practice area}}, {{what the work is, with its date}} · Audience: {{intended users}} · {{Self-check OR Review of someone else's work}}</p>
+<p class="meta">Reviewed {{today's date}} by an AI agent ({{model name, if you know it}}) using health-actuarial-review v0.1 · {{ASOPs assumed, e.g. ASOPs 1, 5, 23, 25, 41, 56}} as in force at the date of the work</p>
+
+<div class="counts">
+  <span><b class="High">{{n}}</b>High</span><span><b class="Medium">{{n}}</b>Medium</span><span><b class="Low">{{n}}</b>Low</span><span><b class="Observation">{{n}}</b>Observation</span>
+</div>
+
+<h2>Bottom line</h2>
+<p>{{Three to five sentences. Say plainly whether it is ready to circulate. Name the main issues. Where you could work out what the fixes would do to the headline figure, say so, with "about" and what you changed to get it. If you could not read formulas or hidden content, say that first.}}</p>
+
+<h2>Fix first</h2>
+<div class="box"><ol class="fix">
+  <li><strong>{{where}}</strong> {{what is wrong, its effect if you can state one, and the fix}}</li>
+  <!-- Three items, five at most: the findings with the largest effect, High first. -->
+</ol></div>
+
+<h2>All findings</h2>
+<div class="tablewrap"><table>
+<tr><th>ID</th><th>Severity</th><th>Where</th><th>Finding and what to do</th><th>Standard</th></tr>
+<tr>
+  <td>F1</td><td class="sev High">High</td><td>{{sheet and cell, script and line, or page and section}}</td>
+  <td>{{One or two sentences: what you noticed and the suggested fix or question.}} <span class="tag">{{Confirmed OR Not found OR Ask the author}}</span>
+    <details open><summary>More</summary><p>{{Optional. The working behind the finding: the recalculation, the cells involved, why it matters to a reader, and whether the guidance is a "should", "should consider" or "may". Use for High findings, and for others only if one sentence is not enough. Delete the whole details element when not needed. Keep the "open" attribute on High findings only.}}</p></details>
+  </td>
+  <td>{{ASOP number and section, or Precept}}</td>
+</tr>
+<!-- One row per finding, in priority order: High, Medium, Low, Observation. -->
+</table></div>
+<p class="legend">Confirmed: I checked it in the file. Not found: I could not find it in what I was given; it may exist elsewhere. Ask the author: only the author can say.</p>
+
+<h2>What looks good</h2>
+<ul><li>{{A specific thing done well.}}</li></ul>
+
+<h2>Questions for the author</h2>
+<ul><li>{{Question about something the file cannot show: who prepared and reviewed it, conflicts, the data source, review already done.}}</li></ul>
+
+<h2>What was and was not checked</h2>
+<p><strong>Checked:</strong> {{what you opened and read, for example the sheets (say how many were hidden) and every formula; what you recalculated; what you compared; any input you varied.}} <strong>Not checked:</strong> {{files you could not open, checks you could not run, anything outside what you were given.}}</p>
+
+<p class="foot">Pre-review aid only: not a peer review, not actuarial advice or an actuarial communication, and not endorsed by the SOA, AAA, ASB, CAS or ABCD. The standards are summarised, not reproduced: read the ASOPs and check for newer versions. Consider having a qualified peer review the work before it is relied on. Skill: github.com/predsymod/actuarial-review-skill</p>
+</body></html>
