@@ -26,8 +26,7 @@ Change "workbook" to whatever you are reviewing: a report, memo, email or code. 
 > is an independent personal project, not endorsed by any actuarial organization. See [NOTICE.md](NOTICE.md).
 
 **Status: v0.1, early.** Health is covered; for other practice areas only the general checks apply. The summaries were drafted with AI assistance
-from the standards and have not yet been reviewed by other actuaries, so expect errors. That is why this repository exists: corrections and other
-practice areas are very welcome ([CONTRIBUTING.md](CONTRIBUTING.md)).
+from the standards and have not yet been reviewed by other actuaries, so expect errors. [Help fixing them](#contributing) is very welcome.
 
 ## What it covers
 Each reference file states the version of the standard it was written from.
@@ -44,6 +43,16 @@ Each reference file states the version of the standard it was written from.
 | Rating factors and small employer certification | ASOP 12, 26 |
 
 Not yet covered: other practice areas (pension, P&C, life), LTC, retiree group benefits (ASOP 6), and the Academy's practice notes.
+
+## Contributing
+Corrections, other practice areas and synthetic test cases are all welcome, and you don't need to know Git:
+
+- [Open an issue](https://github.com/predsymod/actuarial-review-skill/issues/new) and say what is wrong or missing, or
+- send a [message on LinkedIn](https://www.linkedin.com/in/smehmud/), or
+- send a pull request, if you know how.
+
+Anyone whose help improves the skill can be credited here by name and contribution. It's your choice: say if you would like that.
+Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licence
 MIT, see [LICENSE](LICENSE). The standards themselves belong to their publishers (see [NOTICE.md](NOTICE.md)).
