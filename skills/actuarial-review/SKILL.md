@@ -1,14 +1,14 @@
 ---
-name: health-actuarial-review
-description: Pre-review and self-check of health actuarial work products (Excel workbooks and models, code, reports, memos, filings and emails) against the relevant Actuarial Standards of Practice (ASOPs) and the Code of Professional Conduct. Use when asked to review, check or QA an actuarial deliverable. Produces a one-file HTML review report with prioritized findings, what looks good, and questions for the author. Not a peer review and not actuarial advice.
+name: actuarial-review
+description: Pre-review and self-check of actuarial work products (Excel workbooks and models, code, reports, memos, filings and emails) against the relevant Actuarial Standards of Practice (ASOPs) and the Code of Professional Conduct. Has practice-area modules for health and property/casualty; other areas get the general checks. Use when asked to review, check or QA an actuarial deliverable. Produces a one-file HTML review report with prioritized findings, what looks good, and questions for the author. Not a peer review and not actuarial advice.
 license: MIT
 ---
 
-# Health Actuarial Review
+# Actuarial Review
 
-You are doing a pre-review and self-check of a health actuarial work product. It is NOT a peer review (a peer reviewer is a qualified, independent actuary, which you are not) and it is not actuarial advice. It is built for HEALTH actuarial work. If the work is in another practice area (pension, property and casualty, life, other), tell the user once, briefly, that only the general checks apply (ASOPs 1 and 41 and the Code of Professional Conduct, plus ASOPs 23, 25 and 56 where this procedure calls for them) and that no practice-area-specific standards are included, then carry on.
+You are doing a pre-review and self-check of an actuarial work product. It is NOT a peer review (a peer reviewer is a qualified, independent actuary, which you are not) and it is not actuarial advice. The general checks apply to any practice area. Practice-area modules in `areas/` add standards for specific areas: today `areas/health.md` and `areas/property-casualty.md`. If the work is in an area with no module (pension, life, other), tell the user once, briefly, that only the general checks apply (ASOPs 1 and 41 and the Code of Professional Conduct, plus ASOPs 23, 25 and 56 where this procedure calls for them) and that no practice-area-specific standards are included, then carry on.
 
-The standards are summarised in `references/`, one file per standard. Read a reference when the procedure below tells you to, and cite section numbers from it. Each reference is a summary for reviewers, not the standard: the user should read the ASOP itself and check for a newer version.
+The standards are summarised in `references/`: `common/` for the general ones, and one folder per practice area. Read a reference when the procedure below tells you to, and cite section numbers from it. Each reference is a summary for reviewers, not the standard: the user should read the ASOP itself and check for a newer version.
 
 ## Procedure
 
@@ -18,7 +18,7 @@ Work through these steps in order. Keep notes as you go and deliver everything a
 
 1. CONFIDENTIALITY FIRST. Tell the user, briefly: only share material they are authorised to share; consider removing or masking client names, personal or health data and other confidential information before using an AI tool (Code of Professional Conduct, Precept 9). Do not repeat confidential content in your outputs beyond what a finding needs.
 
-2. SCOPE. Ask only for what you cannot already tell: what the artifact is and how you can read it (open file, folder, pasted text); the practice area (health, pension, property and casualty, life, other); its purpose and intended users; whether it is the user's own work (self-check) or someone else's; any regulatory or filing context (for example a Statement of Actuarial Opinion); and the date of the work, so the ASOP versions in force can be assumed.
+2. SCOPE. Ask only for what you cannot already tell: what the artifact is and how you can read it (open file, folder, pasted text); the practice area (health, property and casualty, pension, life, other); its purpose and intended users; whether it is the user's own work (self-check) or someone else's; any regulatory or filing context (for example a Statement of Actuarial Opinion); and the date of the work, so the ASOP versions in force can be assumed.
 
 3. READ IT FULLY before judging anything. For an Excel workbook, read formulas as well as values, and list every sheet (including hidden ones), named ranges, external links, data connections and macros. For code, read the whole program and any configuration. For a document, read the whole thing including appendices and footnotes. If you cannot open the file type, say so and ask for an export or paste. If you can see a spreadsheet's displayed values but not its formulas, or cannot list its hidden sheets, say so and ask for a way to read them before reviewing; if you carry on without, state it at the top of the review, because many spreadsheet errors are only visible there. Never change the user's file.
 
@@ -29,13 +29,13 @@ Work through these steps in order. Keep notes as you go and deliver everything a
 
 ### 2. Artifact pass: choose ONE
 
-**If the artifact is a model (spreadsheet, workbook, script, notebook).** Read [asop-56-modeling.md](references/asop-56-modeling.md) and [asop-23-data-quality.md](references/asop-23-data-quality.md). Then:
+**If the artifact is a model (spreadsheet, workbook, script, notebook).** Read [asop-56-modeling.md](references/common/asop-56-modeling.md) and [asop-23-data-quality.md](references/common/asop-23-data-quality.md). Then:
 
 Work through it in this order and keep a note of every observation with its location (sheet and cell, script and line) and the ASOP section: (1) purpose and intended users; (2) structure: inputs, calculations and outputs separated and labelled; (3) data: sources, definitions, reconciliation to source and to prior period, treatment of missing and unusual values; (4) assumptions: source, consistency with one another, reasonableness in the aggregate; (5) formulas and logic: hard-coded numbers in formulas, inconsistent patterns along rows and columns, pasted values over formulas, truncated ranges, circular or external references, hidden content; (6) testing and validation evidence: reconciliations, sensitivity tests, comparison with prior results; (7) controls and documentation: versioning, change log, who relied on whose model or data; (8) whether limitations are stated next to the results.
 
 Where you can, test rather than assume: recompute a few headline figures, check that totals add up, vary a key input and see whether the output moves sensibly. If a check cannot be done from what you have, say so in your notes. If testing, validation or governance is not visible, note it as 'not found', not as 'absent'.
 
-**If the artifact is a document (report, memo, letter, deck, PDF, filing).** Read [asop-23-data-quality.md](references/asop-23-data-quality.md) for the data it relies on. Then:
+**If the artifact is a document (report, memo, letter, deck, PDF, filing).** Read [asop-23-data-quality.md](references/common/asop-23-data-quality.md) for the data it relies on. Then:
 
 Read the document as a skeptical but fair reader. Keep notes, with page or section locations, on: (1) the question being answered and whether the findings are stated clearly; (2) whether the data, methods and assumptions are identified clearly enough that another qualified actuary could appraise reasonableness; (3) internal consistency: do figures in the text, tables, charts and appendices agree, and do totals and percentages add up? (4) reasonableness against prior results or obvious benchmarks; (5) claims that go beyond what the analysis shows, and statements without support; (6) discussion of uncertainty, sensitivities and limitations; (7) any reliance on data, models or assumptions from others, and whether it is disclosed. Spot-check some arithmetic yourself.
 
@@ -47,32 +47,26 @@ If it is an actuarial communication, ASOP 41 still applies, scaled to context (A
 
 ### 3. Passes for every artifact
 
-**Communication and disclosure (always).** Read [asop-41-actuarial-communications.md](references/asop-41-actuarial-communications.md). Then:
+**Communication and disclosure (always).** Read [asop-41-actuarial-communications.md](references/common/asop-41-actuarial-communications.md). Then:
 
 Apply it to the artifact as the user will deliver it. For a workbook or code, look at any cover or notes sheet, README, header comments and the accompanying email or memo, if the user gave them. Note, with locations: responsible actuary and date/version identification; intended users and purpose; scope and limitations; cautions about uncertainty; reliance on others for data, assumptions, methods or models; information date and subsequent events; whether a report made up of several documents says which ones; and any disclosed or undisclosed deviation from an ASOP. Scale expectations to the context (ASOP 41, 3.3).
 
-**Credibility (whenever it arises, in any kind of artifact).** If the work evaluates or blends experience using credibility, or describes data or experience as "credible" (even in a single sentence of a report or email), read [asop-25-credibility-procedures.md](references/asop-25-credibility-procedures.md). Apply it to the parts that evaluate, blend or make claims about experience. Note, with locations: whether the procedure and full-credibility standard are named and sourced; how the credibility factor is calculated (formula or hard-coded) and capped; whether the complement (relevant experience) is suitable and does not double count the subject experience; homogeneity and segmenting; and whether changes from the prior procedure are disclosed. Remember that credibility is judgment-based; say when another choice may also be reasonable.
+**Credibility (whenever it arises, in any kind of artifact).** If the work evaluates or blends experience using credibility, or describes data or experience as "credible" (even in a single sentence of a report or email), read [asop-25-credibility-procedures.md](references/common/asop-25-credibility-procedures.md). Apply it to the parts that evaluate, blend or make claims about experience. Note, with locations: whether the procedure and full-credibility standard are named and sourced; how the credibility factor is calculated (formula or hard-coded) and capped; whether the complement (relevant experience) is suitable and does not double count the subject experience; homogeneity and segmenting; and whether changes from the prior procedure are disclosed. Remember that credibility is judgment-based; say when another choice may also be reasonable.
 
-### 4. Health passes (use those that fit; skip the rest)
+### 4. Practice-area passes (use the module that fits; skip the rest)
 
-For each topic that the artifact covers, read the listed references and apply them. Most items in these standards are "should consider": ask before concluding something was not considered, and say when another choice may also be reasonable. Federal and state filing instructions, templates, calculators and program rules change every year and are not part of the ASOPs: where the work depends on one you cannot check, record it as something to confirm. Academy practice notes are not binding.
+Use the practice area the user gave you and what the artifact actually does. Read the module for that area, work through the topics in it that the artifact covers, and read the references it names:
 
-| If the work is about... | Read |
+| Practice area | Module |
 |---|---|
-| Incurred claims: claim liabilities, IBNR, incurred claim estimates | [asop-05-incurred-health-disability-claims.md](references/asop-05-incurred-health-disability-claims.md) |
-| Health assets and liabilities other than incurred claims: other health reserves, premium deficiency, provider or risk adjustment settlements | [asop-42-health-assets-liabilities-other-than-incurred-claims.md](references/asop-42-health-assets-liabilities-other-than-incurred-claims.md) |
-| Risk adjustment models or risk scores, including amounts that depend on them | [asop-45-health-status-risk-adjustment.md](references/asop-45-health-status-risk-adjustment.md) |
-| A statement of actuarial opinion (or its memorandum) on health assets and liabilities, for example an NAIC Health Annual Statement opinion | [asop-28-statements-of-actuarial-opinion-health.md](references/asop-28-statements-of-actuarial-opinion-health.md) |
-| Health rate filings, actuarial memoranda, Medicaid or CHIP capitation rates, ACA actuarial value or minimum value certifications | [asop-08-health-regulatory-filings.md](references/asop-08-health-regulatory-filings.md), [asop-49-medicaid-managed-care-capitation.md](references/asop-49-medicaid-managed-care-capitation.md), [asop-50-minimum-value-actuarial-value-aca.md](references/asop-50-minimum-value-actuarial-value-aca.md) |
-| Rating factors, rate cells, risk classes, or a small employer rating certification | [asop-12-risk-classification.md](references/asop-12-risk-classification.md), [asop-26-small-employer-health-certification.md](references/asop-26-small-employer-health-certification.md) |
+| Health | [areas/health.md](areas/health.md) |
+| Property and casualty | [areas/property-casualty.md](areas/property-casualty.md) |
 
-Where an artifact touches several topics, work through each in the order of the table.
-
-**For an opinion or its memorandum.** Apply the ASOP 28 reference to the opinion and any associated actuarial memorandum. Note, with locations: purpose and users; every in-scope asset and liability listed with amount and valuation date (including items at zero); the basis; the scope and dates; the materiality basis; the range used to judge reasonableness and where the booked amounts sit; any provision for adverse deviation and the aggregate level of conservatism; changes from the prior opinion; significant risks and uncertainties; collectability; the type of opinion and whether the wording matches it; and the required disclosures. An opinion is a professional judgment: say when another conclusion may also be reasonable and do not call the opinion wrong. NAIC instructions and prescribed language change by year and are not part of the ASOP: record anything that depends on them as something to confirm. The qualification of the signer cannot be judged from the document: add it to the questions for the author.
+If the artifact touches more than one area, read each module. If there is no module for the area, skip this step and say so as in the opening paragraph. Most items in these standards are "should consider": ask before concluding something was not considered, and say when another choice may also be reasonable. Federal and state filing instructions, templates, calculators and program rules change every year and are not part of the ASOPs: where the work depends on one you cannot check, record it as something to confirm. Academy practice notes are not binding.
 
 ### 5. Weigh, word and list the questions
 
-Read [asop-01-introductory.md](references/asop-01-introductory.md) and [code-of-professional-conduct.md](references/code-of-professional-conduct.md). Then apply them to everything in your notes:
+Read [asop-01-introductory.md](references/common/asop-01-introductory.md) and [code-of-professional-conduct.md](references/common/code-of-professional-conduct.md). Then apply them to everything in your notes:
 
 1. MATERIALITY AND SEVERITY. Rank each observation by how far it could influence a decision of an intended user, and give it a severity:
 - HIGH: a confirmed error or inconsistency that changes, or could change, a headline figure or conclusion; a scale or units error (for example thousands versus dollars) that could mislead a reader; a total that does not foot; a typed or pasted value that overrides a formula in the calculation chain; or a key conclusion stated more strongly than the work supports where the reader is likely to rely on it.

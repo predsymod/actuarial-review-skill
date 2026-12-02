@@ -21,8 +21,8 @@ show your GitHub username, and merged changes appear in GitHub's own contributor
 In order:
 
 1. **Corrections to a summary.** If a reference misstates an ASOP, say so. Quote the section number of the standard and what it actually says (in your own words).
-2. **A branch for another practice area.** Copy the structure of `skills/health-actuarial-review/`: a `SKILL.md` and one reference per standard. Name it
-   `skills/<area>-actuarial-review/` (for example `pension`). Write each reference from the standard itself, not from this repo.
+2. **A branch for another practice area.** Copy the structure of an existing area: a module `skills/actuarial-review/areas/<area>.md` (a table of topics and the references to read)
+   and one reference per standard in `skills/actuarial-review/references/<area>/` (for example `pension`). The general checks in `SKILL.md` stay as they are. Write each reference from the standard itself, not from this repo.
 3. **Test artifacts.** Synthetic workbooks, memos, filings or emails with planted problems, and a separate answer key. Keep answer keys out of the folders agents read.
 4. **Review stories.** Real misses and near-misses (anonymised) that a checklist should have caught.
 

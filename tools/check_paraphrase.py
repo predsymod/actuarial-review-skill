@@ -3,7 +3,7 @@
 The standards are copyrighted by their publishers and are NOT in this repository. To use this check, extract the text of the standards you are
 summarising into a folder on your own machine (one .txt file per standard) and point this script at it. Do not commit that folder.
 
-    python tools/check_paraphrase.py <folder-with-source-text> [--n 12] [--refs skills/health-actuarial-review/references]
+    python tools/check_paraphrase.py <folder-with-source-text> [--n 12] [--refs skills/actuarial-review/references]
 
 A "run" is a stretch of at least N consecutive words (default 12) that appears in both a reference and a source text, ignoring case and
 punctuation. Definitions and short defined terms often match for a few words, which is fine. Long runs should be reworded in your own words.
@@ -27,7 +27,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("source_dir")
     ap.add_argument("--n", type=int, default=12, help="minimum run length in words")
-    ap.add_argument("--refs", default=str(Path(__file__).resolve().parent.parent / "skills" / "health-actuarial-review" / "references"))
+    ap.add_argument("--refs", default=str(Path(__file__).resolve().parent.parent / "skills" / "actuarial-review" / "references"))
     args = ap.parse_args()
     n = args.n
 
@@ -42,7 +42,7 @@ def main() -> int:
             grams.setdefault(tuple(w[i:i + n]), src.name)
 
     found = False
-    for ref in sorted(Path(args.refs).glob("*.md")):
+    for ref in sorted(Path(args.refs).rglob("*.md")):
         w = words(ref.read_text(encoding="utf-8"))
         hit = [False] * len(w)
         owner = {}

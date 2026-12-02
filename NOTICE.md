@@ -3,7 +3,7 @@
 ## The standards are not in this repository
 The Actuarial Standards of Practice (ASOPs) are published and copyrighted by the Actuarial Standards Board. The Code of Professional
 Conduct, the U.S. Qualification Standards and the Applicability Guidelines are published by the American Academy of Actuaries and the
-other U.S. actuarial organizations. This repository does **not** reproduce them. The files in `skills/health-actuarial-review/references/`
+other U.S. actuarial organizations. This repository does **not** reproduce them. The files in `skills/actuarial-review/references/`
 are original summaries written for people reviewing a work product: they paraphrase, cite section numbers, and add practical prompts
 that are clearly marked as reviewer suggestions and not requirements of the standards.
 
